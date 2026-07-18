@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gowthaman Ramu — Full Stack Engineer &amp; Data Scientist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #f2f0ea; color: #131210; font-family: 'Archivo', sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+a:hover { opacity: 0.75; }
+::selection { background: #131210; color: #f2f0ea; }
+@keyframes mq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+@media (pointer: fine) { body, a, button { cursor: none; } }
+@media (max-width: 720px) {
+  [data-navlinks] { display: none !important; }
+  [data-herobadge] { display: none !important; }
+  [data-eyebrow] { padding-right: 0 !important; }
+  nav { padding: 16px 20px !important; }
+  section { padding-left: 20px !important; padding-right: 20px !important; }
+  [data-tilt] { padding: 26px 20px !important; }
+  [data-ink] { width: 86% !important; }
+  [data-ink] > div:last-child { max-width: 100% !important; margin-left: 0 !important; justify-content: flex-start !important; }
+  [data-acc-head] { padding: 16px 20px !important; gap: 14px !important; }
+  [data-acc-body] p { padding: 8px 20px 24px 20px !important; }
+  [data-screen-label="Tool Ticker"] { padding: 48px 0 56px !important; }
+  [data-preloader] { padding: 20px !important; }
+}
+</style>
+</helmet>
+<div ref="{{ rootRef }}" style="--ac: {{ accent }}; background: #f2f0ea; color: #131210; font-family: 'Archivo', sans-serif; overflow-x: hidden;">
+  <div data-cursor="1" style="position: fixed; top: 0; left: 0; width: 12px; height: 12px; border-radius: 50%; background: #fff; mix-blend-mode: difference; z-index: 999; pointer-events: none;"></div>
+
+  <div data-preloader="1" style="position: fixed; inset: 0; background: #131210; color: #f2f0ea; z-index: 1000; display: flex; flex-direction: column; justify-content: space-between; padding: 32px 40px; box-sizing: border-box; transition: transform 1s cubic-bezier(.76, 0, .24, 1); overflow: hidden;">
+    <div style="position: relative; display: flex; justify-content: space-between; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: #8a867c;">
+      <span>GR./</span>
+      <span>Portfolio — 2026</span>
+    </div>
+    <div style="position: relative; overflow: hidden;">
+      <div data-pl-name="1" style="font-size: clamp(2.4rem, 6vw, 5.5rem); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em; line-height: 1; transform: translateY(110%); transition: transform 1s cubic-bezier(.16, 1, .3, 1);">Gowthaman <span style="font-style: italic; font-weight: 300; color: var(--ac, #ff4a1f);">Ramu</span></div>
+    </div>
+    <div style="position: relative; display: flex; justify-content: space-between; align-items: flex-end;">
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase; color: #8a867c;">Loading experience</span>
+      <span style="font-size: clamp(4rem, 10vw, 9rem); font-weight: 200; line-height: 0.9; font-variant-numeric: tabular-nums;"><span data-count="1">0</span><span style="font-size: 0.35em; color: var(--ac, #ff4a1f);">%</span></span>
+    </div>
+  </div>
+
+  <nav style="position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 22px 40px; mix-blend-mode: difference; color: #fff;">
+    <a href="#top" data-hover="1" style="font-weight: 800; font-size: 18px; letter-spacing: -0.02em;">GR./</a>
+    <div data-navlinks="1" style="display: flex; gap: 28px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.22em;">
+      <a href="#story" data-split="1" data-hover="1">Story</a>
+      <a href="#skills" data-split="1" data-hover="1">Skills</a>
+      <a href="#work" data-split="1" data-hover="1">Work</a>
+      <a href="#journey" data-split="1" data-hover="1">Journey</a>
+      <a href="#contact" data-split="1" data-hover="1">Contact</a>
+    </div>
+    <a href="mailto:gowthamgokul99@gmail.com" data-split="1" data-hover="1" style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.22em; border: 1px solid #fff; padding: 10px 18px;">Hire Me</a>
+  </nav>
+
+  <section id="top" data-screen-label="Hero" style="min-height: 100vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 140px 40px 0; box-sizing: border-box; position: relative;">
+    <div data-herobadge="1" style="position: absolute; top: 120px; right: 48px; width: 130px; height: 130px; display: flex; align-items: center; justify-content: center;">
+      <svg viewBox="0 0 200 200" style="position: absolute; inset: 0; width: 100%; height: 100%; animation: spin 14s linear infinite;">
+        <defs><path id="heroCirclePath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"></path></defs>
+        <text style="font-family: 'IBM Plex Mono', monospace; font-size: 12.5px; letter-spacing: 4px; text-transform: uppercase; fill: #131210;"><textPath href="#heroCirclePath">Full Stack · Data Science · AI ·&#160;</textPath></text>
+      </svg>
+      <span style="width: 46px; height: 46px; border: 1px solid #131210; display: block; animation: spin 10s linear infinite reverse;"></span>
+      <span style="position: absolute; width: 8px; height: 8px; border-radius: 50%; background: var(--ac, #ff4a1f);"></span>
+    </div>
+    <div data-reveal="1" data-eyebrow="1" style="display: flex; align-items: center; gap: 16px; margin-bottom: 28px; padding-right: 190px;">
+      <span style="width: 9px; height: 9px; border-radius: 50%; background: var(--ac, #ff4a1f); display: inline-block;"></span>
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; text-transform: uppercase; color: #6f6b62;">Full Stack Engineer · Data Scientist · AI Systems Architect</span>
+    </div>
+    <h1 data-reveal="1" style="margin: 0; font-size: clamp(4rem, 14vw, 15rem); line-height: 0.84; letter-spacing: -0.04em; text-transform: uppercase; font-weight: 800;">
+      <span data-px="6" style="display: block; will-change: transform;">Gowtha&shy;man</span>
+      <span data-px="-9" style="display: block; font-style: italic; font-weight: 300; color: var(--ac, #ff4a1f); will-change: transform;">Ramu</span>
+    </h1>
+    <div data-reveal="1" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px; padding: 40px 0 32px; border-bottom: 1px solid #131210;">
+      <p style="margin: 0; max-width: 520px; font-size: 19px; line-height: 1.5; font-weight: 400; color: #3d3a34;">Building next-generation digital products at the intersection of <em style="font-style: italic;">AI systems</em>, <em style="font-style: italic;">data engineering</em>, and <em style="font-style: italic;">immersive web experiences</em>.</p>
+      <div style="text-align: right;">
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.35em; text-transform: uppercase; color: #6f6b62;">Based in</div>
+        <div style="font-size: 26px; font-style: italic; font-weight: 500;">Dubai, UAE</div>
+      </div>
+    </div>
+    <div style="display: flex; justify-content: space-between; padding: 14px 0 18px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #6f6b62;">
+      <span>Portfolio — 2026</span>
+      <span>Scroll to explore ↓</span>
+    </div>
+  </section>
+
+  <div data-screen-label="Ticker" style="border-top: 1px solid #131210; border-bottom: 1px solid #131210; overflow: hidden; padding: 14px 0; background: #131210; color: #f2f0ea;">
+    <div data-marquee="1" style="display: flex; width: max-content; animation: mq 26s linear infinite; white-space: nowrap;">
+      <span style="font-size: clamp(1.6rem, 3vw, 2.6rem); font-weight: 700; text-transform: uppercase; letter-spacing: -0.02em;">Full Stack Engineer&nbsp;—&nbsp;Data Scientist&nbsp;—&nbsp;AI Architect&nbsp;—&nbsp;Full Stack Engineer&nbsp;—&nbsp;Data Scientist&nbsp;—&nbsp;AI Architect&nbsp;—&nbsp;</span>
+      <span style="font-size: clamp(1.6rem, 3vw, 2.6rem); font-weight: 700; text-transform: uppercase; letter-spacing: -0.02em;">Full Stack Engineer&nbsp;—&nbsp;Data Scientist&nbsp;—&nbsp;AI Architect&nbsp;—&nbsp;Full Stack Engineer&nbsp;—&nbsp;Data Scientist&nbsp;—&nbsp;AI Architect&nbsp;—&nbsp;</span>
+    </div>
+  </div>
+
+  <section id="story" data-screen-label="Story" style="padding: 140px 40px; max-width: 1600px; margin: 0 auto; box-sizing: border-box;">
+    <div data-reveal="1" style="display: flex; align-items: center; gap: 16px; margin-bottom: 40px;">
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; color: var(--ac, #ff4a1f);">01</span>
+      <span style="width: 48px; height: 1px; background: #131210; display: inline-block;"></span>
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; text-transform: uppercase; color: #6f6b62;">The Story</span>
+    </div>
+    <h2 style="margin: 0 0 80px; font-size: clamp(3rem, 7vw, 7rem); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase; font-weight: 800;"><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1);">Beyond</span></span><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1) 0.14s; font-style: italic; font-weight: 300; color: var(--ac, #ff4a1f);">Convention</span></span></h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 64px; align-items: start;">
+      <div data-reveal="1" style="position: relative; border: 1px solid #131210; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+        <span style="position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: #d9d5cb;"></span>
+        <span style="position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: #d9d5cb;"></span>
+        <span style="position: absolute; width: 55%; aspect-ratio: 1 / 1; border: 1px solid #131210; animation: spin 26s linear infinite reverse;"></span>
+        <svg viewBox="0 0 200 200" style="position: relative; width: 76%; animation: spin 18s linear infinite;">
+          <defs><path id="storyCirclePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"></path></defs>
+          <circle cx="100" cy="100" r="62" fill="none" stroke="#131210" stroke-width="0.6" stroke-dasharray="3 5"></circle>
+          <text style="font-family: 'IBM Plex Mono', monospace; font-size: 11.5px; letter-spacing: 3.5px; text-transform: uppercase; fill: #131210;"><textPath href="#storyCirclePath">Engineer — Data Scientist — AI Architect — Builder —&#160;</textPath></text>
+        </svg>
+        <span style="position: absolute; width: 12px; height: 12px; border-radius: 50%; background: var(--ac, #ff4a1f);"></span>
+        <div style="position: absolute; bottom: 20px; left: 20px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.35em; text-transform: uppercase; color: #6f6b62; background: #f2f0ea; padding: 6px 10px;">Dubai, UAE · 2026</div>
+      </div>
+      <div>
+        <p data-reveal="1" style="margin: 0 0 20px; font-size: clamp(1.4rem, 2vw, 1.8rem); line-height: 1.35; font-weight: 400;">From mechanical engineering to the frontiers of artificial intelligence — I architect systems that think, automate, and scale.</p>
+        <p data-reveal="1" style="margin: 0 0 56px; font-size: 16px; line-height: 1.7; color: #6f6b62;">Results-driven Data Scientist and Full Stack Engineer skilled in Python, Deep Learning (PyTorch), and AWS. I specialize in transforming complex data into deployable ML solutions, building intelligent automation pipelines, and crafting immersive digital experiences.</p>
+        <div style="display: flex; flex-direction: column;">
+          <div data-reveal="1" style="display: grid; grid-template-columns: 90px 1fr; gap: 20px; padding: 20px 0; border-top: 1px solid #d9d5cb;">
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ac, #ff4a1f);">2016</span>
+            <div><strong style="font-weight: 700;">Engineering Begins</strong><div style="font-size: 14px; color: #6f6b62; margin-top: 4px;">Mechanical Engineering at GCE Bodinayakkanur</div></div>
+          </div>
+          <div data-reveal="1" style="display: grid; grid-template-columns: 90px 1fr; gap: 20px; padding: 20px 0; border-top: 1px solid #d9d5cb;">
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ac, #ff4a1f);">2020</span>
+            <div><strong style="font-weight: 700;">Graduated B.E.</strong><div style="font-size: 14px; color: #6f6b62; margin-top: 4px;">Pivoting toward technology and data</div></div>
+          </div>
+          <div data-reveal="1" style="display: grid; grid-template-columns: 90px 1fr; gap: 20px; padding: 20px 0; border-top: 1px solid #d9d5cb;">
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ac, #ff4a1f);">2024</span>
+            <div><strong style="font-weight: 700;">Data Analyst</strong><div style="font-size: 14px; color: #6f6b62; margin-top: 4px;">QuickSoft Technology, Dubai — real-time analytics &amp; automation</div></div>
+          </div>
+          <div data-reveal="1" style="display: grid; grid-template-columns: 90px 1fr; gap: 20px; padding: 20px 0; border-top: 1px solid #d9d5cb;">
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ac, #ff4a1f);">2025</span>
+            <div><strong style="font-weight: 700;">Data Science</strong><div style="font-size: 14px; color: #6f6b62; margin-top: 4px;">IIT-Madras GUVI — Advanced ML, Deep Learning, AI systems</div></div>
+          </div>
+          <div data-reveal="1" style="display: grid; grid-template-columns: 90px 1fr; gap: 20px; padding: 20px 0; border-top: 1px solid #d9d5cb; border-bottom: 1px solid #d9d5cb;">
+            <span style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: var(--ac, #ff4a1f);">2026</span>
+            <div><strong style="font-weight: 700;">Building the Future</strong><div style="font-size: 14px; color: #6f6b62; margin-top: 4px;">Full-stack AI products &amp; immersive engineering</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Kinetic Type" style="padding: 120px 40px; border-top: 1px solid #131210; text-align: center;">
+    <div style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; text-transform: uppercase; color: #6f6b62; margin-bottom: 48px;">( Scroll — variable weight )</div>
+    <div data-wght="1" style="font-size: clamp(3.5rem, 10vw, 10rem); line-height: 0.95; text-transform: uppercase; letter-spacing: -0.03em; font-variation-settings: 'wght' 100;">Systems</div>
+    <div data-wght="1" style="font-size: clamp(3.5rem, 10vw, 10rem); line-height: 0.95; text-transform: uppercase; letter-spacing: -0.03em; font-variation-settings: 'wght' 100;">that think,</div>
+    <div data-wght="1" style="font-size: clamp(3.5rem, 10vw, 10rem); line-height: 0.95; text-transform: uppercase; letter-spacing: -0.03em; font-style: italic; color: var(--ac, #ff4a1f); font-variation-settings: 'wght' 100;">automate</div>
+    <div data-wght="1" style="font-size: clamp(3.5rem, 10vw, 10rem); line-height: 0.95; text-transform: uppercase; letter-spacing: -0.03em; font-variation-settings: 'wght' 100;">&amp; scale.</div>
+  </section>
+
+  <section data-screen-label="Specimen Tiles" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); border-top: 1px solid #131210;">
+    <div style="background: #1fab4a; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+      <div data-px="5" style="width: 82%; aspect-ratio: 1 / 1; border-radius: 50%; background: #ff4a1f; display: flex; align-items: center; justify-content: center; will-change: transform;"><span style="font-size: clamp(5rem, 10vw, 9rem); font-weight: 500; letter-spacing: -0.05em; color: #131210;">gr</span></div>
+    </div>
+    <div style="background: #6a5cd8; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+      <div data-px="-6" style="width: 82%; aspect-ratio: 1 / 1; border-radius: 50%; background: #1fab4a; display: flex; align-items: center; justify-content: center; will-change: transform;"><span style="font-size: clamp(5rem, 10vw, 9rem); font-weight: 500; letter-spacing: -0.05em; color: #131210;">ai</span></div>
+    </div>
+    <div style="background: #f2d21f; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+      <div data-px="4" style="width: 82%; aspect-ratio: 1 / 1; border-radius: 50%; background: #2b4bff; display: flex; align-items: center; justify-content: center; will-change: transform;"><span style="font-size: clamp(5rem, 10vw, 9rem); font-weight: 500; letter-spacing: -0.05em; color: #f2f0ea;">ml</span></div>
+    </div>
+    <div style="background: #e84a9b; aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+      <div data-px="-5" style="width: 82%; aspect-ratio: 1 / 1; border-radius: 50%; background: #f2f0ea; display: flex; align-items: center; justify-content: center; will-change: transform;"><span style="font-size: clamp(5rem, 10vw, 9rem); font-weight: 500; letter-spacing: -0.05em; color: #131210;">db</span></div>
+    </div>
+  </section>
+
+  <section id="skills" data-screen-label="Capabilities" style="padding: 140px 40px; max-width: 1600px; margin: 0 auto; box-sizing: border-box; border-top: 1px solid #131210;">
+    <div data-reveal="1" style="display: flex; align-items: center; gap: 16px; margin-bottom: 40px;">
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; color: var(--ac, #ff4a1f);">02</span>
+      <span style="width: 48px; height: 1px; background: #131210; display: inline-block;"></span>
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; text-transform: uppercase; color: #6f6b62;">Capabilities</span>
+    </div>
+    <h2 style="margin: 0 0 80px; font-size: clamp(3rem, 7vw, 7rem); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase; font-weight: 800;"><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1);">Technical</span></span><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1) 0.14s; font-style: italic; font-weight: 300; color: var(--ac, #ff4a1f);">Ecosystem</span></span></h2>
+    <div style="max-width: 1100px; margin: 0 auto;">
+      <div data-reveal="1" data-tilt="1" data-ink="dark" style="position: relative; z-index: 1; width: min(430px, 66%); margin-left: 0; background: #ff4a1f; color: #131210; padding: 28px 26px; box-sizing: border-box; aspect-ratio: 4 / 5; display: flex; flex-direction: column; justify-content: space-between; will-change: transform;">
+        <div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; color: rgba(19,18,16,0.65); margin-bottom: 18px;">01</div>
+          <h3 style="margin: 0; font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em; line-height: 0.95;">Languages &amp; Frameworks</h3>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 58%;">
+          <span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Python</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Pandas</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">NumPy</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Matplotlib</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Streamlit</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">React</span>
+        </div>
+      </div>
+      <div data-reveal="1" data-tilt="1" data-ink="dark" style="position: relative; z-index: 2; width: min(430px, 66%); margin-left: auto; margin-right: 0; margin-top: max(-380px, -26vw); background: #f2d21f; color: #131210; padding: 28px 26px; box-sizing: border-box; aspect-ratio: 4 / 5; display: flex; flex-direction: column; justify-content: space-between; will-change: transform;">
+        <div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; color: rgba(19,18,16,0.65); margin-bottom: 18px;">02</div>
+          <h3 style="margin: 0; font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 300; text-transform: uppercase; letter-spacing: -0.02em; line-height: 0.98;">AI &amp; Machine Learning</h3>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 58%; margin-left: auto; justify-content: flex-end;">
+          <span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">PyTorch</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Scikit-learn</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">NLP</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">CNN / RNN</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">LLM</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">RAG</span>
+        </div>
+      </div>
+      <div data-reveal="1" data-tilt="1" data-ink="dark" style="position: relative; z-index: 3; width: min(430px, 66%); margin-left: 8%; margin-top: max(-380px, -26vw); background: #1fab4a; color: #131210; padding: 28px 26px; box-sizing: border-box; aspect-ratio: 4 / 5; display: flex; flex-direction: column; justify-content: space-between; will-change: transform;">
+        <div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; color: rgba(19,18,16,0.65); margin-bottom: 18px;">03</div>
+          <h3 style="margin: 0; font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em; line-height: 0.95;">Data &amp; Databases</h3>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 58%;">
+          <span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">MySQL</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">MongoDB</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Vector Search</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Data Pipelines</span>
+        </div>
+      </div>
+      <div data-reveal="1" data-tilt="1" data-ink="dark" style="position: relative; z-index: 4; width: min(430px, 66%); margin-left: auto; margin-right: 4%; margin-top: max(-380px, -26vw); background: #e84a9b; color: #131210; padding: 28px 26px; box-sizing: border-box; aspect-ratio: 4 / 5; display: flex; flex-direction: column; justify-content: space-between; will-change: transform;">
+        <div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; color: rgba(19,18,16,0.65); margin-bottom: 18px;">04</div>
+          <h3 style="margin: 0; font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 300; text-transform: uppercase; letter-spacing: -0.02em; line-height: 0.98;">Cloud &amp; DevOps</h3>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 58%; margin-left: auto; justify-content: flex-end;">
+          <span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">AWS</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Deployment</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">API Development</span><span style="padding: 7px 12px; border: 1px solid rgba(19,18,16,0.45); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Automation</span>
+        </div>
+      </div>
+      <div data-reveal="1" data-tilt="1" data-ink="cream" style="position: relative; z-index: 5; width: min(430px, 66%); margin-left: 2%; margin-top: max(-380px, -26vw); background: #2b4bff; color: #f2f0ea; padding: 28px 26px; box-sizing: border-box; aspect-ratio: 4 / 5; display: flex; flex-direction: column; justify-content: space-between; will-change: transform;">
+        <div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; color: rgba(242,240,234,0.75); margin-bottom: 18px;">05</div>
+          <h3 style="margin: 0; font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em; line-height: 0.95;">Dashboard &amp; Analytics</h3>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 58%;">
+          <span style="padding: 7px 12px; border: 1px solid rgba(242,240,234,0.55); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Tableau</span><span style="padding: 7px 12px; border: 1px solid rgba(242,240,234,0.55); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Power BI</span><span style="padding: 7px 12px; border: 1px solid rgba(242,240,234,0.55); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Data Visualization</span><span style="padding: 7px 12px; border: 1px solid rgba(242,240,234,0.55); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Reporting</span>
+        </div>
+      </div>
+      <div data-reveal="1" data-tilt="1" data-ink="cream" style="position: relative; z-index: 6; width: min(430px, 66%); margin-left: auto; margin-right: 8%; margin-top: max(-380px, -26vw); background: #6a5cd8; color: #f2f0ea; padding: 28px 26px; box-sizing: border-box; aspect-ratio: 4 / 5; display: flex; flex-direction: column; justify-content: space-between; will-change: transform;">
+        <div>
+          <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; color: rgba(242,240,234,0.75); margin-bottom: 18px;">06</div>
+          <h3 style="margin: 0; font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 300; text-transform: uppercase; letter-spacing: -0.02em; line-height: 0.98;">Engineering</h3>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: 8px; max-width: 58%; margin-left: auto; justify-content: flex-end;">
+          <span style="padding: 7px 12px; border: 1px solid rgba(242,240,234,0.55); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Full Stack</span><span style="padding: 7px 12px; border: 1px solid rgba(242,240,234,0.55); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">UI/UX</span><span style="padding: 7px 12px; border: 1px solid rgba(242,240,234,0.55); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">System Design</span><span style="padding: 7px 12px; border: 1px solid rgba(242,240,234,0.55); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Process Automation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div data-screen-label="Tool Ticker" style="overflow: hidden; padding: 80px 0 90px;">
+    <div style="background: #131210; color: #f2f0ea; overflow: hidden; padding: 22px 0; transform: rotate(-2.5deg); width: 112%; margin-left: -6%; border-top: 1px solid #131210; border-bottom: 1px solid #131210;">
+      <div data-marquee="1.2" style="display: flex; width: max-content; animation: mq 31s linear infinite; white-space: nowrap;"><span style="display: flex; align-items: baseline; gap: 28px; padding-right: 28px;"><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; letter-spacing: -0.03em; white-space: nowrap;">PYTHON</span><span style="color:#ff4a1f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 300; font-style: italic; white-space: nowrap;">PyTorch</span><span style="color:#f2d21f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; letter-spacing: -0.02em; color: transparent; -webkit-text-stroke: 1.5px #f2f0ea; white-space: nowrap;">AWS</span><span style="color:#1fab4a; font-size: 0.5em; align-self: center;">✦</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: clamp(1.3rem, 2.6vw, 2.1rem); letter-spacing: 0.3em; align-self: center; white-space: nowrap;">MONGODB</span><span style="color:#e84a9b; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 100; white-space: nowrap;">React</span><span style="color:#2b4bff; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 700; font-style: italic; letter-spacing: -0.02em; color: #ff4a1f; white-space: nowrap;">STREAMLIT</span><span style="color:#6a5cd8; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; color: transparent; -webkit-text-stroke: 1.5px #f2d21f; white-space: nowrap;">LLM</span><span style="color:#ff4a1f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 500; font-style: italic; color: #1fab4a; white-space: nowrap;">rag</span><span style="color:#f2d21f; font-size: 0.5em; align-self: center;">✦</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: clamp(1.3rem, 2.6vw, 2.1rem); letter-spacing: 0.3em; align-self: center; color: #e84a9b; white-space: nowrap;">LANGFLOW</span><span style="color:#2b4bff; font-size: 0.5em; align-self: center;">✦</span></span><span style="display: flex; align-items: baseline; gap: 28px; padding-right: 28px;"><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; letter-spacing: -0.03em; white-space: nowrap;">PYTHON</span><span style="color:#ff4a1f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 300; font-style: italic; white-space: nowrap;">PyTorch</span><span style="color:#f2d21f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; letter-spacing: -0.02em; color: transparent; -webkit-text-stroke: 1.5px #f2f0ea; white-space: nowrap;">AWS</span><span style="color:#1fab4a; font-size: 0.5em; align-self: center;">✦</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: clamp(1.3rem, 2.6vw, 2.1rem); letter-spacing: 0.3em; align-self: center; white-space: nowrap;">MONGODB</span><span style="color:#e84a9b; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 100; white-space: nowrap;">React</span><span style="color:#2b4bff; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 700; font-style: italic; letter-spacing: -0.02em; color: #ff4a1f; white-space: nowrap;">STREAMLIT</span><span style="color:#6a5cd8; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; color: transparent; -webkit-text-stroke: 1.5px #f2d21f; white-space: nowrap;">LLM</span><span style="color:#ff4a1f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 500; font-style: italic; color: #1fab4a; white-space: nowrap;">rag</span><span style="color:#f2d21f; font-size: 0.5em; align-self: center;">✦</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: clamp(1.3rem, 2.6vw, 2.1rem); letter-spacing: 0.3em; align-self: center; color: #e84a9b; white-space: nowrap;">LANGFLOW</span><span style="color:#2b4bff; font-size: 0.5em; align-self: center;">✦</span></span></div>
+    </div>
+    <div style="background: #f2f0ea; color: #131210; overflow: hidden; padding: 22px 0; transform: rotate(2deg); width: 112%; margin-left: -6%; margin-top: 34px; border-top: 1px solid #131210; border-bottom: 1px solid #131210;">
+      <div data-marquee="1.4" style="display: flex; width: max-content; animation: mq 36s linear infinite reverse; white-space: nowrap;"><span style="display: flex; align-items: baseline; gap: 28px; padding-right: 28px;"><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 300; font-style: italic; white-space: nowrap;">Tableau</span><span style="color:#ff4a1f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; letter-spacing: -0.03em; white-space: nowrap;">POWER BI</span><span style="color:#1fab4a; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; color: transparent; -webkit-text-stroke: 1.5px #131210; white-space: nowrap;">MYSQL</span><span style="color:#e84a9b; font-size: 0.5em; align-self: center;">✦</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: clamp(1.3rem, 2.6vw, 2.1rem); letter-spacing: 0.3em; align-self: center; white-space: nowrap;">pandas</span><span style="color:#2b4bff; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 100; white-space: nowrap;">NLP</span><span style="color:#6a5cd8; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 700; font-style: italic; letter-spacing: -0.02em; color: #2b4bff; white-space: nowrap;">Scikit-learn</span><span style="color:#f2d21f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; color: transparent; -webkit-text-stroke: 1.5px #d0326e; white-space: nowrap;">VECTOR SEARCH</span><span style="color:#ff4a1f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 500; font-style: italic; color: #b0612f; white-space: nowrap;">deep learning</span><span style="color:#1fab4a; font-size: 0.5em; align-self: center;">✦</span></span><span style="display: flex; align-items: baseline; gap: 28px; padding-right: 28px;"><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 300; font-style: italic; white-space: nowrap;">Tableau</span><span style="color:#ff4a1f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; letter-spacing: -0.03em; white-space: nowrap;">POWER BI</span><span style="color:#1fab4a; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; color: transparent; -webkit-text-stroke: 1.5px #131210; white-space: nowrap;">MYSQL</span><span style="color:#e84a9b; font-size: 0.5em; align-self: center;">✦</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: clamp(1.3rem, 2.6vw, 2.1rem); letter-spacing: 0.3em; align-self: center; white-space: nowrap;">pandas</span><span style="color:#2b4bff; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 100; white-space: nowrap;">NLP</span><span style="color:#6a5cd8; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 700; font-style: italic; letter-spacing: -0.02em; color: #2b4bff; white-space: nowrap;">Scikit-learn</span><span style="color:#f2d21f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 800; color: transparent; -webkit-text-stroke: 1.5px #d0326e; white-space: nowrap;">VECTOR SEARCH</span><span style="color:#ff4a1f; font-size: 0.5em; align-self: center;">✦</span><span style="font-size: clamp(2.2rem, 4.5vw, 3.8rem); line-height: 1;font-weight: 500; font-style: italic; color: #b0612f; white-space: nowrap;">deep learning</span><span style="color:#1fab4a; font-size: 0.5em; align-self: center;">✦</span></span></div>
+    </div>
+  </div>
+
+  <section data-screen-label="Index" style="border-top: 1px solid #131210;">
+    <div style="display: flex; justify-content: space-between; align-items: center; padding: 20px 40px; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; text-transform: uppercase; color: #6f6b62;">
+      <span>Index — What I do</span>
+      <span>( Tap to expand )</span>
+    </div>
+    <div style="display: flex; flex-direction: column;">
+      <div data-acc="1" style="background: #d0326e; overflow: hidden;">
+        <div data-acc-head="1" data-hover="1" style="display: flex; align-items: center; gap: 28px; padding: 20px 40px;">
+          <span style="font-size: 26px; font-weight: 700; min-width: 36px;">1</span><span style="align-self: stretch; width: 1px; background: rgba(19,18,16,0.35);"></span>
+          <span style="font-size: clamp(1.5rem, 3.2vw, 2.8rem); font-weight: 100; letter-spacing: -0.01em;">Full Stack Development</span>
+          <span data-acc-ic="1" style="margin-left: auto; font-size: 20px; transition: transform 0.4s;">⌄</span>
+        </div>
+        <div data-acc-body="1" style="max-height: 0; overflow: hidden; transition: max-height 0.6s cubic-bezier(.16, 1, .3, 1);"><p style="margin: 0; padding: 8px 40px 32px 105px; max-width: 720px; font-size: 15px; line-height: 1.65; color: rgba(19,18,16,0.85);">End-to-end web applications — from React frontends to Python backends, REST APIs, and production deployment. MozhiOil is a live example: a complete business platform with an AI concierge built in.</p></div>
+      </div>
+      <div data-acc="1" style="background: #ff4a1f; overflow: hidden;">
+        <div data-acc-head="1" data-hover="1" style="display: flex; align-items: center; gap: 28px; padding: 20px 40px;">
+          <span style="font-size: 26px; font-weight: 700; min-width: 36px;">2</span><span style="align-self: stretch; width: 1px; background: rgba(19,18,16,0.35);"></span>
+          <span style="font-size: clamp(1.5rem, 3.2vw, 2.8rem); font-weight: 200; letter-spacing: -0.01em;">Machine Learning</span>
+          <span data-acc-ic="1" style="margin-left: auto; font-size: 20px; transition: transform 0.4s;">⌄</span>
+        </div>
+        <div data-acc-body="1" style="max-height: 0; overflow: hidden; transition: max-height 0.6s cubic-bezier(.16, 1, .3, 1);"><p style="margin: 0; padding: 8px 40px 32px 105px; max-width: 720px; font-size: 15px; line-height: 1.65; color: rgba(19,18,16,0.85);">Supervised and unsupervised models with Scikit-learn — classification, regression, clustering — taken from notebook experiments to deployable, monitored solutions.</p></div>
+      </div>
+      <div data-acc="1" style="background: #f2d21f; overflow: hidden;">
+        <div data-acc-head="1" data-hover="1" style="display: flex; align-items: center; gap: 28px; padding: 20px 40px;">
+          <span style="font-size: 26px; font-weight: 700; min-width: 36px;">3</span><span style="align-self: stretch; width: 1px; background: rgba(19,18,16,0.35);"></span>
+          <span style="font-size: clamp(1.5rem, 3.2vw, 2.8rem); font-weight: 300; letter-spacing: -0.01em;">Deep Learning</span>
+          <span data-acc-ic="1" style="margin-left: auto; font-size: 20px; transition: transform 0.4s;">⌄</span>
+        </div>
+        <div data-acc-body="1" style="max-height: 0; overflow: hidden; transition: max-height 0.6s cubic-bezier(.16, 1, .3, 1);"><p style="margin: 0; padding: 8px 40px 32px 105px; max-width: 720px; font-size: 15px; line-height: 1.65; color: rgba(19,18,16,0.85);">Neural networks in PyTorch — CNNs for vision, RNNs for sequence data — trained, tuned, and optimized for real-world performance.</p></div>
+      </div>
+      <div data-acc="1" style="background: #1fab4a; overflow: hidden;">
+        <div data-acc-head="1" data-hover="1" style="display: flex; align-items: center; gap: 28px; padding: 20px 40px;">
+          <span style="font-size: 26px; font-weight: 700; min-width: 36px;">4</span><span style="align-self: stretch; width: 1px; background: rgba(19,18,16,0.35);"></span>
+          <span style="font-size: clamp(1.5rem, 3.2vw, 2.8rem); font-weight: 400; letter-spacing: -0.01em;">NLP &amp; LLM Systems</span>
+          <span data-acc-ic="1" style="margin-left: auto; font-size: 20px; transition: transform 0.4s;">⌄</span>
+        </div>
+        <div data-acc-body="1" style="max-height: 0; overflow: hidden; transition: max-height 0.6s cubic-bezier(.16, 1, .3, 1);"><p style="margin: 0; padding: 8px 40px 32px 105px; max-width: 720px; font-size: 15px; line-height: 1.65; color: rgba(19,18,16,0.85);">Language understanding at production scale — LLM-driven conversational bots, prompt pipelines, and text analytics that turn unstructured language into structured action.</p></div>
+      </div>
+      <div data-acc="1" style="background: #2b4bff; overflow: hidden; color: #f2f0ea;">
+        <div data-acc-head="1" data-hover="1" style="display: flex; align-items: center; gap: 28px; padding: 20px 40px;">
+          <span style="font-size: 26px; font-weight: 700; min-width: 36px;">5</span><span style="align-self: stretch; width: 1px; background: rgba(242,240,234,0.4);"></span>
+          <span style="font-size: clamp(1.5rem, 3.2vw, 2.8rem); font-weight: 500; letter-spacing: -0.01em;">RAG Pipelines</span>
+          <span data-acc-ic="1" style="margin-left: auto; font-size: 20px; transition: transform 0.4s;">⌄</span>
+        </div>
+        <div data-acc-body="1" style="max-height: 0; overflow: hidden; transition: max-height 0.6s cubic-bezier(.16, 1, .3, 1);"><p style="margin: 0; padding: 8px 40px 32px 105px; max-width: 720px; font-size: 15px; line-height: 1.65; color: rgba(242,240,234,0.85);">Retrieval-augmented generation over MongoDB Vector Search and DataStax Astra DB — grounding LLM answers in your own data, orchestrated with Langflow.</p></div>
+      </div>
+      <div data-acc="1" style="background: #6a5cd8; overflow: hidden; color: #f2f0ea;">
+        <div data-acc-head="1" data-hover="1" style="display: flex; align-items: center; gap: 28px; padding: 20px 40px;">
+          <span style="font-size: 26px; font-weight: 700; min-width: 36px;">6</span><span style="align-self: stretch; width: 1px; background: rgba(242,240,234,0.4);"></span>
+          <span style="font-size: clamp(1.5rem, 3.2vw, 2.8rem); font-weight: 600; letter-spacing: -0.01em;">Data Engineering</span>
+          <span data-acc-ic="1" style="margin-left: auto; font-size: 20px; transition: transform 0.4s;">⌄</span>
+        </div>
+        <div data-acc-body="1" style="max-height: 0; overflow: hidden; transition: max-height 0.6s cubic-bezier(.16, 1, .3, 1);"><p style="margin: 0; padding: 8px 40px 32px 105px; max-width: 720px; font-size: 15px; line-height: 1.65; color: rgba(242,240,234,0.85);">Automated extraction, cleaning, and reconciliation pipelines — like the daily debit/credit engine that cut errors 40% and saved 10 hours a week at QuickSoft.</p></div>
+      </div>
+      <div data-acc="1" style="background: #b0612f; overflow: hidden; color: #f2f0ea;">
+        <div data-acc-head="1" data-hover="1" style="display: flex; align-items: center; gap: 28px; padding: 20px 40px;">
+          <span style="font-size: 26px; font-weight: 700; min-width: 36px;">7</span><span style="align-self: stretch; width: 1px; background: rgba(242,240,234,0.4);"></span>
+          <span style="font-size: clamp(1.5rem, 3.2vw, 2.8rem); font-weight: 700; letter-spacing: -0.01em;">Cloud &amp; AWS</span>
+          <span data-acc-ic="1" style="margin-left: auto; font-size: 20px; transition: transform 0.4s;">⌄</span>
+        </div>
+        <div data-acc-body="1" style="max-height: 0; overflow: hidden; transition: max-height 0.6s cubic-bezier(.16, 1, .3, 1);"><p style="margin: 0; padding: 8px 40px 32px 105px; max-width: 720px; font-size: 15px; line-height: 1.65; color: rgba(242,240,234,0.85);">Deploying and hosting production workloads on AWS — Streamlit apps, APIs, and ML services that stay fast and available.</p></div>
+      </div>
+      <div data-acc="1" style="background: #a9a49a; overflow: hidden;">
+        <div data-acc-head="1" data-hover="1" style="display: flex; align-items: center; gap: 28px; padding: 20px 40px;">
+          <span style="font-size: 26px; font-weight: 700; min-width: 36px;">8</span><span style="align-self: stretch; width: 1px; background: rgba(19,18,16,0.35);"></span>
+          <span style="font-size: clamp(1.5rem, 3.2vw, 2.8rem); font-weight: 800; letter-spacing: -0.01em;">Dashboards &amp; BI</span>
+          <span data-acc-ic="1" style="margin-left: auto; font-size: 20px; transition: transform 0.4s;">⌄</span>
+        </div>
+        <div data-acc-body="1" style="max-height: 0; overflow: hidden; transition: max-height 0.6s cubic-bezier(.16, 1, .3, 1);"><p style="margin: 0; padding: 8px 40px 32px 105px; max-width: 720px; font-size: 15px; line-height: 1.65; color: rgba(19,18,16,0.85);">Tableau and Power BI dashboards that make real-time financial and operational metrics readable at a glance — for the people who decide.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" data-screen-label="Selected Work" style="padding: 140px 40px; max-width: 1600px; margin: 0 auto; box-sizing: border-box;">
+    <div data-reveal="1" style="display: flex; align-items: center; gap: 16px; margin-bottom: 40px;">
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; color: var(--ac, #ff4a1f);">03</span>
+      <span style="width: 48px; height: 1px; background: #131210; display: inline-block;"></span>
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; text-transform: uppercase; color: #6f6b62;">Selected Work</span>
+    </div>
+    <h2 style="margin: 0 0 80px; font-size: clamp(3rem, 7vw, 7rem); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase; font-weight: 800;"><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1);">Featured</span></span><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1) 0.14s; font-style: italic; font-weight: 300; color: var(--ac, #ff4a1f);">Projects</span></span></h2>
+    <div data-reveal="1" data-hover="1" data-tilt="1" style="position: relative; border: 1px solid #131210; padding: 64px 48px; margin-bottom: 24px; background: #131210; color: #f2f0ea; overflow: hidden; will-change: transform;">
+      <div style="position: absolute; top: 0; right: 0; background: var(--ac, #ff4a1f); color: #fff; padding: 10px 24px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase;">Flagship</div>
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: clamp(64px, 8vw, 120px); font-weight: 300; line-height: 1; color: rgba(242,240,234,0.12); margin-bottom: 24px;">001</div>
+      <h3 data-px="4" style="margin: 0 0 8px; font-size: clamp(2.6rem, 5vw, 5rem); font-style: italic; font-weight: 400; line-height: 0.95; letter-spacing: -0.02em; will-change: transform;">MozhiOil</h3>
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ac, #ff4a1f); margin-bottom: 28px;">Full-Stack Platform · WhatsApp AI Concierge</div>
+      <p style="margin: 0 0 32px; max-width: 640px; font-size: 17px; line-height: 1.6; color: #b8b4aa;">A comprehensive full-stack web application for the oil industry — a complete business website merged with an LLM-driven WhatsApp concierge bot, powered by a RAG pipeline over MongoDB Vector Search, with conversational flows orchestrated in Langflow and DataStax Astra DB.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px;">
+        <span style="padding: 8px 14px; border: 1px solid rgba(242,240,234,0.3); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Full Stack</span><span style="padding: 8px 14px; border: 1px solid rgba(242,240,234,0.3); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">LLM</span><span style="padding: 8px 14px; border: 1px solid rgba(242,240,234,0.3); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">RAG</span><span style="padding: 8px 14px; border: 1px solid rgba(242,240,234,0.3); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Python</span><span style="padding: 8px 14px; border: 1px solid rgba(242,240,234,0.3); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">MongoDB Vector Search</span><span style="padding: 8px 14px; border: 1px solid rgba(242,240,234,0.3); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Langflow</span><span style="padding: 8px 14px; border: 1px solid rgba(242,240,234,0.3); font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">WhatsApp API</span>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+        <a href="https://mozhi-oil.onrender.com/" target="_blank" rel="noopener noreferrer" data-hover="1" style="padding: 14px 26px; background: var(--ac, #ff4a1f); color: #fff; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;">Live Site ↗</a>
+        <a href="https://github.com/Thevirtualhero" target="_blank" rel="noopener noreferrer" data-hover="1" style="padding: 14px 26px; border: 1px solid rgba(242,240,234,0.4); color: #f2f0ea; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;">GitHub ↗</a>
+      </div>
+    </div>
+    <div data-reveal="1" data-hover="1" data-tilt="1" style="position: relative; border: 1px solid #131210; padding: 64px 48px; overflow: hidden; will-change: transform;" style-hover="background: #131210; color: #f2f0ea;">
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: clamp(64px, 8vw, 120px); font-weight: 300; line-height: 1; color: rgba(19,18,16,0.08); margin-bottom: 24px;">002</div>
+      <h3 style="margin: 0 0 8px; font-size: clamp(2.2rem, 4vw, 4rem); font-style: italic; font-weight: 400; line-height: 0.95; letter-spacing: -0.02em;">Financial Expense Analytics</h3>
+      <div style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ac, #ff4a1f); margin-bottom: 28px;">Real-time Financial Intelligence</div>
+      <p style="margin: 0 0 32px; max-width: 640px; font-size: 17px; line-height: 1.6; color: #6f6b62;">Interactive Streamlit web application hosted on AWS — analyzing corporate expense reports and visualizing real-time financial metrics, with automated extraction, cleaning, and reconciliation of daily debit and credit data from complex Excel spreadsheets.</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px;">
+        <span style="padding: 8px 14px; border: 1px solid #c9c4b8; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Python</span><span style="padding: 8px 14px; border: 1px solid #c9c4b8; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Streamlit</span><span style="padding: 8px 14px; border: 1px solid #c9c4b8; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">AWS</span><span style="padding: 8px 14px; border: 1px solid #c9c4b8; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Pandas</span><span style="padding: 8px 14px; border: 1px solid #c9c4b8; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Data Automation</span>
+      </div>
+      <a href="https://github.com/Thevirtualhero" target="_blank" rel="noopener noreferrer" data-hover="1" style="padding: 14px 26px; border: 1px solid #131210; font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; display: inline-block;">GitHub ↗</a>
+    </div>
+  </section>
+
+  <section id="journey" data-screen-label="Journey" style="padding: 140px 40px; max-width: 1600px; margin: 0 auto; box-sizing: border-box; border-top: 1px solid #131210;">
+    <div data-reveal="1" style="display: flex; align-items: center; gap: 16px; margin-bottom: 40px;">
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; color: var(--ac, #ff4a1f);">04</span>
+      <span style="width: 48px; height: 1px; background: #131210; display: inline-block;"></span>
+      <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; text-transform: uppercase; color: #6f6b62;">Background</span>
+    </div>
+    <h2 style="margin: 0 0 80px; font-size: clamp(3rem, 7vw, 7rem); line-height: 0.92; letter-spacing: -0.03em; text-transform: uppercase; font-weight: 800;"><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1);">Professional</span></span><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1) 0.14s; font-style: italic; font-weight: 300; color: var(--ac, #ff4a1f);">Journey</span></span></h2>
+    <div data-reveal="1" data-tilt="1" style="border: 1px solid #131210; padding: 48px 40px; margin-bottom: 48px; will-change: transform;">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-bottom: 28px;">
+        <div>
+          <h3 style="margin: 0; font-size: 32px; font-style: italic; font-weight: 400;">Data Analyst</h3>
+          <div style="font-size: 17px; color: #6f6b62; margin-top: 4px;">QuickSoft Technology</div>
+        </div>
+        <div style="text-align: right; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.2em;">
+          <div style="color: var(--ac, #ff4a1f);">Aug 2024 — Present</div>
+          <div style="color: #6f6b62; margin-top: 4px;">Dubai, UAE</div>
+        </div>
+      </div>
+      <ul style="margin: 0 0 28px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px;">
+        <li style="display: flex; gap: 12px; font-size: 16px; line-height: 1.6; color: #3d3a34;"><span style="color: var(--ac, #ff4a1f);">▸</span>Analyzed real-time financial and operational data to deliver actionable insights to management.</li>
+        <li style="display: flex; gap: 12px; font-size: 16px; line-height: 1.6; color: #3d3a34;"><span style="color: var(--ac, #ff4a1f);">▸</span>Automated key accounting processes, reducing errors by 40% and saving 10 working hours per week.</li>
+      </ul>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+        <span style="padding: 7px 12px; border: 1px solid #c9c4b8; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Data Analysis</span><span style="padding: 7px 12px; border: 1px solid #c9c4b8; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Process Automation</span><span style="padding: 7px 12px; border: 1px solid #c9c4b8; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase;">Financial Reporting</span>
+      </div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
+      <div data-reveal="1" data-tilt="1" style="border: 1px solid #131210; padding: 40px 32px; will-change: transform;">
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.35em; text-transform: uppercase; color: #6f6b62; margin-bottom: 24px;">Education</div>
+        <div style="padding-bottom: 20px; margin-bottom: 20px; border-bottom: 1px solid #d9d5cb;">
+          <div style="font-size: 18px; font-weight: 700;">Master of Data Science — Advanced Programming Professional</div>
+          <div style="font-size: 14px; color: #6f6b62; margin-top: 6px;">IIT-M GUVI · 2025</div>
+        </div>
+        <div>
+          <div style="font-size: 18px; font-weight: 700;">B.E. Mechanical Engineering</div>
+          <div style="font-size: 14px; color: #6f6b62; margin-top: 6px;">Government College of Engineering, Bodinayakkanur · 2016 — 2020</div>
+        </div>
+      </div>
+      <div data-reveal="1" data-tilt="1" style="border: 1px solid #131210; padding: 40px 32px; will-change: transform;">
+        <div style="font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.35em; text-transform: uppercase; color: #6f6b62; margin-bottom: 24px;">Certifications</div>
+        <div style="display: flex; flex-direction: column; gap: 14px;">
+          <div style="display: flex; align-items: center; gap: 12px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--ac, #ff4a1f); display: inline-block;"></span><span style="font-size: 17px; font-weight: 600;">Data Science</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #6f6b62;">IIT-Madras GUVI · 2025</span></div>
+          <div style="display: flex; align-items: center; gap: 12px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--ac, #ff4a1f); display: inline-block;"></span><span style="font-size: 17px; font-weight: 600;">Python</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #6f6b62;">Certified</span></div>
+          <div style="display: flex; align-items: center; gap: 12px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--ac, #ff4a1f); display: inline-block;"></span><span style="font-size: 17px; font-weight: 600;">Pandas</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #6f6b62;">Certified</span></div>
+          <div style="display: flex; align-items: center; gap: 12px;"><span style="width: 8px; height: 8px; border-radius: 50%; background: var(--ac, #ff4a1f); display: inline-block;"></span><span style="font-size: 17px; font-weight: 600;">MySQL</span><span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: #6f6b62;">Certified</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Orbit" style="background: #131210; color: #f2f0ea; padding: 120px 40px; display: flex; justify-content: center; overflow: hidden;">
+    <div style="position: relative; width: min(700px, 86vw); aspect-ratio: 1 / 1; display: flex; align-items: center; justify-content: center;">
+      <div style="text-align: center; font-size: clamp(1.7rem, 3.4vw, 3rem); font-weight: 600; line-height: 1.08; letter-spacing: -0.02em;">The<br>Full-Stack<br>Mind.</div>
+      <div style="position: absolute; inset: 0; animation: spin 44s linear infinite;">
+        <div style="position: absolute; inset: 0; transform: rotate(0deg);"><div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%) rotate(-7deg); width: clamp(72px, 15vw, 110px); aspect-ratio: 1 / 1; background: #ff4a1f; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; box-sizing: border-box;"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.2em; color: #131210;">001</span><span style="font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 700; color: #131210; letter-spacing: -0.03em;">py</span></div></div>
+        <div style="position: absolute; inset: 0; transform: rotate(45deg);"><div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%) rotate(9deg); width: clamp(72px, 15vw, 110px); aspect-ratio: 1 / 1; background: #1fab4a; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; box-sizing: border-box;"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.2em; color: #131210;">002</span><span style="font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 700; color: #131210; letter-spacing: -0.03em;">torch</span></div></div>
+        <div style="position: absolute; inset: 0; transform: rotate(90deg);"><div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%) rotate(-5deg); width: clamp(72px, 15vw, 110px); aspect-ratio: 1 / 1; background: #f2d21f; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; box-sizing: border-box;"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.2em; color: #131210;">003</span><span style="font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 700; color: #131210; letter-spacing: -0.03em;">aws</span></div></div>
+        <div style="position: absolute; inset: 0; transform: rotate(135deg);"><div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%) rotate(11deg); width: clamp(72px, 15vw, 110px); aspect-ratio: 1 / 1; background: #e84a9b; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; box-sizing: border-box;"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.2em; color: #131210;">004</span><span style="font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 700; color: #131210; letter-spacing: -0.03em;">sql</span></div></div>
+        <div style="position: absolute; inset: 0; transform: rotate(180deg);"><div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%) rotate(-9deg); width: clamp(72px, 15vw, 110px); aspect-ratio: 1 / 1; background: #2b4bff; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; box-sizing: border-box;"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.2em; color: #f2f0ea;">005</span><span style="font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 700; color: #f2f0ea; letter-spacing: -0.03em;">rag</span></div></div>
+        <div style="position: absolute; inset: 0; transform: rotate(225deg);"><div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%) rotate(6deg); width: clamp(72px, 15vw, 110px); aspect-ratio: 1 / 1; background: #6a5cd8; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; box-sizing: border-box;"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.2em; color: #f2f0ea;">006</span><span style="font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 700; color: #f2f0ea; letter-spacing: -0.03em;">llm</span></div></div>
+        <div style="position: absolute; inset: 0; transform: rotate(270deg);"><div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%) rotate(-12deg); width: clamp(72px, 15vw, 110px); aspect-ratio: 1 / 1; background: #f2f0ea; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; box-sizing: border-box;"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.2em; color: #131210;">007</span><span style="font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 700; color: #131210; letter-spacing: -0.03em;">bi</span></div></div>
+        <div style="position: absolute; inset: 0; transform: rotate(315deg);"><div style="position: absolute; top: 0; left: 50%; transform: translateX(-50%) rotate(8deg); width: clamp(72px, 15vw, 110px); aspect-ratio: 1 / 1; background: #b0612f; display: flex; flex-direction: column; justify-content: space-between; padding: 10px; box-sizing: border-box;"><span style="font-family: 'IBM Plex Mono', monospace; font-size: 9px; letter-spacing: 0.2em; color: #f2f0ea;">008</span><span style="font-size: clamp(1.4rem, 3vw, 2.2rem); font-weight: 700; color: #f2f0ea; letter-spacing: -0.03em;">api</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" data-screen-label="Contact" style="background: #131210; color: #f2f0ea; padding: 140px 40px 100px;">
+    <div style="max-width: 1600px; margin: 0 auto;">
+      <div data-reveal="1" style="display: flex; align-items: center; gap: 16px; margin-bottom: 48px;">
+        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; color: var(--ac, #ff4a1f);">05</span>
+        <span style="width: 48px; height: 1px; background: #f2f0ea; display: inline-block;"></span>
+        <span style="font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 0.4em; text-transform: uppercase; color: #8a867c;">Get in Touch</span>
+      </div>
+      <h2 style="margin: 0 0 80px; font-size: clamp(3rem, 9vw, 9rem); line-height: 0.88; letter-spacing: -0.03em; text-transform: uppercase; font-weight: 800;"><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1);">Let's build</span></span><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1) 0.14s; font-style: italic; font-weight: 300; color: var(--ac, #ff4a1f);">something</span></span><span style="display: block; overflow: hidden;"><span data-line="1" style="display: block; transform: translateY(115%); transition: transform 1.1s cubic-bezier(.16, 1, .3, 1) 0.28s;">extraordinary</span></span></h2>
+      <div data-reveal="1" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1px; background: rgba(242,240,234,0.2); border: 1px solid rgba(242,240,234,0.2);">
+        <a href="mailto:gowthamgokul99@gmail.com" data-hover="1" style="background: #131210; padding: 32px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+          <span><span style="display: block; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #8a867c; margin-bottom: 6px;">Email</span><span style="font-size: 18px;">gowthamgokul99@gmail.com</span></span><span style="color: var(--ac, #ff4a1f);">↗</span>
+        </a>
+        <a href="tel:+971558850754" data-hover="1" style="background: #131210; padding: 32px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+          <span><span style="display: block; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #8a867c; margin-bottom: 6px;">Phone</span><span style="font-size: 18px;">+971 55 885 0754</span></span><span style="color: var(--ac, #ff4a1f);">↗</span>
+        </a>
+        <a href="https://github.com/Thevirtualhero" target="_blank" rel="noopener noreferrer" data-hover="1" style="background: #131210; padding: 32px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+          <span><span style="display: block; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #8a867c; margin-bottom: 6px;">GitHub</span><span style="font-size: 18px;">Thevirtualhero</span></span><span style="color: var(--ac, #ff4a1f);">↗</span>
+        </a>
+        <a href="https://www.linkedin.com/in/gowthaman-r-42324b1b6/" target="_blank" rel="noopener noreferrer" data-hover="1" style="background: #131210; padding: 32px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+          <span><span style="display: block; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: #8a867c; margin-bottom: 6px;">LinkedIn</span><span style="font-size: 18px;">Gowthaman R</span></span><span style="color: var(--ac, #ff4a1f);">↗</span>
+        </a>
+        <a href="uploads/resume.pdf" download="Gowthaman-Ramu-Resume.pdf" data-hover="1" style="background: var(--ac, #ff4a1f); color: #fff; padding: 32px 28px; display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+          <span><span style="display: block; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(255,255,255,0.75); margin-bottom: 6px;">Resume</span><span style="font-size: 18px; font-weight: 700;">Download PDF</span></span><span>↓</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer data-screen-label="Footer" style="background: #131210; color: #f2f0ea; overflow: hidden; padding-bottom: 32px;">
+    <div style="overflow: hidden; padding: 40px 0 24px; border-top: 1px solid rgba(242,240,234,0.15);">
+      <div data-marquee="1.6" style="display: flex; width: max-content; animation: mq 42s linear infinite; white-space: nowrap;">
+        <span style="font-size: clamp(5rem, 12vw, 12rem); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em; line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(242,240,234,0.5);">Gowthaman Ramu&nbsp;—&nbsp;Gowthaman Ramu&nbsp;—&nbsp;</span>
+        <span style="font-size: clamp(5rem, 12vw, 12rem); font-weight: 800; text-transform: uppercase; letter-spacing: -0.03em; line-height: 1; color: transparent; -webkit-text-stroke: 1px rgba(242,240,234,0.5);">Gowthaman Ramu&nbsp;—&nbsp;Gowthaman Ramu&nbsp;—&nbsp;</span>
+      </div>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; padding: 24px 40px 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase; color: #8a867c;">
+      <span>Designed &amp; Built by Gowthaman Ramu</span>
+      <div style="display: flex; gap: 24px;">
+        <a href="https://github.com/Thevirtualhero" target="_blank" rel="noopener noreferrer" data-split="1" data-hover="1">GitHub</a>
+        <a href="https://www.linkedin.com/in/gowthaman-r-42324b1b6/" target="_blank" rel="noopener noreferrer" data-split="1" data-hover="1">LinkedIn</a>
+        <a href="mailto:gowthamgokul99@gmail.com" data-split="1" data-hover="1">Email</a>
+        <a href="uploads/resume.pdf" download="Gowthaman-Ramu-Resume.pdf" data-split="1" data-hover="1" style="color: var(--ac, #ff4a1f);">Resume ↓</a>
+      </div>
+      <span>© 2026</span>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;accent&quot;: {&quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#ff4a1f&quot;, &quot;options&quot;: [&quot;#ff4a1f&quot;, &quot;#1a8f3c&quot;, &quot;#2b4bff&quot;, &quot;#b8005c&quot;], &quot;section&quot;: &quot;Theme&quot;, &quot;tsType&quot;: &quot;string&quot;}, &quot;marqueeSpeed&quot;: {&quot;editor&quot;: &quot;range&quot;, &quot;default&quot;: 26, &quot;min&quot;: 8, &quot;max&quot;: 60, &quot;step&quot;: 1, &quot;unit&quot;: &quot;s&quot;, &quot;section&quot;: &quot;Motion&quot;, &quot;tsType&quot;: &quot;number&quot;}, &quot;motion&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;section&quot;: &quot;Motion&quot;, &quot;tsType&quot;: &quot;boolean&quot;}}">
+class Component extends DCLogic {
+  rootRef = React.createRef();
+  renderVals() {
+    return { rootRef: this.rootRef, accent: this.props.accent ?? '#ff4a1f' };
+  }
+  componentDidMount() {
+    const root = this.rootRef.current;
+    if (!root) return;
+    this.root = root;
+    const cur = root.querySelector('[data-cursor]');
+    let cx = innerWidth / 2, cy = innerHeight / 2, tx = cx, ty = cy, sc = 1, tsc = 1;
+    this.nx = 0; this.ny = 0;
+    this.onMove = (e) => {
+      tx = e.clientX; ty = e.clientY;
+      this.nx = (e.clientX / innerWidth - 0.5) * 2;
+      this.ny = (e.clientY / innerHeight - 0.5) * 2;
+    };
+    this.onOver = (e) => { tsc = (e.target.closest && e.target.closest('a,button,[data-hover]')) ? 3.2 : 1; };
+    addEventListener('mousemove', this.onMove);
+    addEventListener('mouseover', this.onOver);
+    // scroll reveals
+    const reveals = [...root.querySelectorAll('[data-reveal]')];
+    reveals.forEach(el => {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(36px)';
+      el.style.transition = 'opacity .9s cubic-bezier(.16,1,.3,1), transform .9s cubic-bezier(.16,1,.3,1)';
+    });
+    reveals.forEach(el => {
+      const sibs = el.parentElement ? [...el.parentElement.children].filter(c => c.hasAttribute && c.hasAttribute('data-reveal')) : [el];
+      const idx = Math.max(0, sibs.indexOf(el));
+      el.style.transitionDelay = (idx * 110) + 'ms';
+    });
+    this.io = new IntersectionObserver(es => es.forEach(en => {
+      if (en.isIntersecting) { en.target.style.opacity = '1'; en.target.style.transform = 'none'; this.io.unobserve(en.target); }
+    }), { threshold: 0.12 });
+    // preloader: count up, slide away, then start reveals
+    const pl = root.querySelector('[data-preloader]');
+    const cnt = root.querySelector('[data-count]');
+    const plName = root.querySelector('[data-pl-name]');
+    const startReveals = () => { reveals.forEach(el => this.io.observe(el)); lineHeads.forEach(el => this.ioLines.observe(el)); };
+    if (pl && cnt) {
+      if (plName) setTimeout(() => { plName.style.transform = 'translateY(0)'; }, 150);
+      const t0 = performance.now(), dur = 2600;
+      const tick = (now) => {
+        const p = Math.min(1, (now - t0) / dur);
+        const e = 1 - Math.pow(1 - p, 3);
+        cnt.textContent = Math.round(e * 100);
+        if (p < 1) { requestAnimationFrame(tick); }
+        else {
+          setTimeout(() => {
+            pl.style.transform = 'translateY(-100%)';
+            setTimeout(() => { pl.style.display = 'none'; }, 1050);
+            startReveals();
+          }, 250);
+        }
+      };
+      requestAnimationFrame(tick);
+    } else { startReveals(); }
+    // letter-roll links
+    root.querySelectorAll('[data-split]').forEach(el => {
+      const txt = el.textContent; el.textContent = '';
+      const inners = [];
+      [...txt].forEach((ch, i) => {
+        const o = document.createElement('span');
+        o.style.cssText = 'display:inline-block;overflow:hidden;vertical-align:top;height:1.2em;line-height:1.2;';
+        const inn = document.createElement('span');
+        inn.style.cssText = 'display:block;line-height:1.2;transition:transform .45s cubic-bezier(.76,0,.24,1);transition-delay:' + (i * 22) + 'ms;';
+        const c = ch === ' ' ? '\u00A0' : ch;
+        const a = document.createElement('span'); a.style.display = 'block'; a.textContent = c;
+        const b = document.createElement('span'); b.style.display = 'block'; b.textContent = c;
+        inn.append(a, b); o.append(inn); el.append(o); inners.push(inn);
+      });
+      el.addEventListener('mouseenter', () => inners.forEach(inn => inn.style.transform = 'translateY(-50%)'));
+      el.addEventListener('mouseleave', () => inners.forEach(inn => inn.style.transform = 'translateY(0)'));
+    });
+    // masked headline line reveals — observe the parent h2, not the clipped spans
+    const lineHeads = [...new Set([...root.querySelectorAll('[data-line]')].map(el => el.closest('h2')).filter(Boolean))];
+    this.ioLines = new IntersectionObserver(es => es.forEach(en => {
+      if (en.isIntersecting) {
+        en.target.querySelectorAll('[data-line]').forEach(l => { l.style.transform = 'translateY(0)'; });
+        this.ioLines.unobserve(en.target);
+      }
+    }), { threshold: 0.2 });
+    // colored capability cards: fix chip borders for their ink color
+    root.querySelectorAll('[data-ink]').forEach(card => {
+      const cream = card.getAttribute('data-ink') === 'cream';
+      const b = cream ? 'rgba(242,240,234,0.55)' : 'rgba(19,18,16,0.45)';
+      card.querySelectorAll('span').forEach(s => { if (s.style.borderWidth || s.style.border) s.style.borderColor = b; });
+    });
+    // 3D tilt cards
+    root.querySelectorAll('[data-tilt]').forEach(el => {
+      el.addEventListener('mouseenter', () => { el.style.transition = 'transform .3s cubic-bezier(.16,1,.3,1), background .3s, color .3s, opacity .3s'; });
+      el.addEventListener('mousemove', e => {
+        const r = el.getBoundingClientRect();
+        const px = (e.clientX - r.left) / r.width - 0.5, py = (e.clientY - r.top) / r.height - 0.5;
+        el.style.transform = 'perspective(900px) rotateX(' + (-py * 5).toFixed(2) + 'deg) rotateY(' + (px * 7).toFixed(2) + 'deg) translateY(-4px)';
+      });
+      el.addEventListener('mouseleave', () => { el.style.transform = 'none'; });
+    });
+    // accordion index
+    root.querySelectorAll('[data-acc]').forEach(row => {
+      const head = row.querySelector('[data-acc-head]');
+      const body = row.querySelector('[data-acc-body]');
+      const ic = row.querySelector('[data-acc-ic]');
+      if (!head || !body) return;
+      head.addEventListener('click', () => {
+        const open = body.style.maxHeight && body.style.maxHeight !== '0px';
+        body.style.maxHeight = open ? '0px' : body.scrollHeight + 'px';
+        if (ic) ic.style.transform = open ? 'rotate(0deg)' : 'rotate(180deg)';
+      });
+    });
+    // rAF loop: cursor, scroll-weight, parallax
+    const wEls = [...root.querySelectorAll('[data-wght]')];
+    const pxEls = [...root.querySelectorAll('[data-px]')];
+    const loop = () => {
+      cx += (tx - cx) * 0.18; cy += (ty - cy) * 0.18; sc += (tsc - sc) * 0.15;
+      if (cur) cur.style.transform = 'translate(' + (cx - 6) + 'px,' + (cy - 6) + 'px) scale(' + sc + ')';
+      if (this.motion !== false) {
+        const vh = innerHeight;
+        wEls.forEach(el => {
+          const r = el.getBoundingClientRect();
+          const p = Math.max(0, 1 - Math.abs((r.top + r.height / 2) - vh / 2) / (vh * 0.6));
+          el.style.fontVariationSettings = "'wght' " + Math.round(100 + 800 * p);
+        });
+        pxEls.forEach(el => {
+          const f = parseFloat(el.getAttribute('data-px')) || 5;
+          el.style.transform = 'translate(' + (this.nx * f) + 'px,' + (this.ny * f * 0.6) + 'px)';
+        });
+      }
+      this.raf = requestAnimationFrame(loop);
+    };
+    this.raf = requestAnimationFrame(loop);
+    this.applyTweaks();
+  }
+  applyTweaks() {
+    if (!this.root) return;
+    const speed = this.props.marqueeSpeed ?? 26;
+    this.motion = this.props.motion ?? true;
+    this.root.querySelectorAll('[data-marquee]').forEach(t => {
+      const mult = parseFloat(t.getAttribute('data-marquee')) || 1;
+      t.style.animationDuration = (mult * speed) + 's';
+      t.style.animationPlayState = this.motion ? 'running' : 'paused';
+    });
+  }
+  componentDidUpdate() { this.applyTweaks(); }
+  componentWillUnmount() {
+    cancelAnimationFrame(this.raf);
+    removeEventListener('mousemove', this.onMove);
+    removeEventListener('mouseover', this.onOver);
+    if (this.io) this.io.disconnect();
+    if (this.ioLines) this.ioLines.disconnect();
+  }
+}
+</script>
+</body>
+</html>
